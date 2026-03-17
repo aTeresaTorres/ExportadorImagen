@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Imágenes - Múltiples Formatos</title>
+</head>
+<body>
+    <h1>Conversor de Imágenes</h1>
+    
+    <div>
+        <label for="imageInput">Selecciona una imagen:</label>
+        <input type="file" id="imageInput" accept="image/*">
+    </div>
+    
+    <div style="margin-top: 20px;">
+        <h3>Selecciona formatos de salida:</h3>
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; max-width: 400px;">
+            <label>
+                <input type="checkbox" value="image/jpeg" checked> JPEG
+            </label>
+            <label>
+                <input type="checkbox" value="image/png" checked> PNG
+            </label>
+            <label>
+                <input type="checkbox" value="image/gif"> GIF
+            </label>
+            <label>
+                <input type="checkbox" value="image/bmp"> BMP
+            </label>
+            <label>
+                <input type="checkbox" value="image/tiff"> TIFF
+            </label>
+            <label>
+                <input type="checkbox" value="image/svg+xml"> SVG
+            </label>
+        </div>
+    </div>
+    
+    <div style="margin-top: 20px;">
+        <button id="selectAllBtn">Seleccionar Todos</button>
+        <button id="deselectAllBtn">Deseleccionar Todos</button>
+    </div>
+    
+    <div style="margin-top: 20px;">
+        <button id="convertSelectedBtn" style="padding: 10px; background-color: #4CAF50; color: white;">Convertir Formatos Seleccionados</button>
+        <button id="convertAllBtn" style="padding: 10px; background-color: #2196F3; color: white;">Exportar a TODOS los formatos</button>
+    </div>
+    
+    <div style="margin-top: 20px; display: flex; gap: 20px;">
+        <div>
+            <h3>Vista Previa Original:</h3>
+            <canvas id="originalCanvas" style="max-width: 300px; max-height: 300px; border: 1px solid #ccc;"></canvas>
+        </div>
+        <div>
+            <h3>Resultados:</h3>
+            <div id="results" style="border: 1px solid #ccc; padding: 10px; min-width: 300px;">
+                <p>Selecciona formatos y haz clic en convertir</p>
+            </div>
+        </div>
+    </div>
+    
+    <div id="info" style="margin-top: 10px;"></div>
+    
+    <script src="converter.js"></script>
+</body>
+</html>
